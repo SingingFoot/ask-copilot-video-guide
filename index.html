@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ask Copilot about a Power BI report</title><meta name="description" content="Ask a question in plain language and get a short answer with a chart. This video (2:33) shows how to open Copilot from Proxima Cloud CRM, what to ask, and what to check."><link rel="canonical" href="https://singingfoot.github.io/ask-copilot-video-guide/">
+<meta name="author" content="Oleh Shynkarenko"><meta property="og:title" content="Ask Copilot about a Power BI report"><meta property="og:description" content="Ask a question in plain language and get a short answer with a chart. This video (2:33) shows how to open Copilot from Proxima Cloud CRM, what to ask, and what to check."><meta property="og:url" content="https://singingfoot.github.io/ask-copilot-video-guide/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='3' fill='%23a8324a'/%3E%3Cpath d='M4 5h8M4 8h8M4 11h5' stroke='%23fff' stroke-width='1.6'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+Condensed:wght@600&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<style>:root{--a:#a8324a;--a-wash:#fbeef0}
+:root{--ink:#1c2530;--soft:#56616e;--line:#d9dfe5;--paper:#fff;--wash:var(--a-wash);font-size:17px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 1rem/1.62 "IBM Plex Sans",system-ui,sans-serif;-webkit-text-size-adjust:100%}
+a{color:var(--a);text-underline-offset:3px}a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--a);outline-offset:3px;border-radius:2px}
+.top{background:var(--a-wash);border-bottom:1px solid var(--line)}
+.wrap{max-width:1200px;margin:0 auto;padding:0 32px}
+.top .wrap{padding-top:56px;padding-bottom:48px;display:grid;gap:40px;align-items:center}
+.top.split .wrap{grid-template-columns:minmax(0,1fr) minmax(0,1.15fr)}
+h1,h2,h3{font-family:"IBM Plex Sans Condensed","IBM Plex Sans",sans-serif;line-height:1.16;text-wrap:balance}
+h1{font-size:clamp(2rem,4.4vw,3.1rem);font-weight:600;margin:0 0 18px;letter-spacing:-.01em}
+h2{font-size:1.75rem;font-weight:600;margin:64px 0 14px}
+h3{font-size:1.2rem;font-weight:600;margin:32px 0 8px}
+.lede{font-size:1.16rem;line-height:1.55;margin:0;max-width:62ch}
+.by{color:var(--soft);font-size:.9rem;margin:20px 0 0;max-width:62ch}
+.top img{display:block;width:100%;height:auto;border-radius:6px;border:1px solid var(--line)}
+.page{display:grid;grid-template-columns:220px minmax(0,1fr);gap:56px;padding-top:40px;padding-bottom:72px}
+nav{font-size:.9rem;line-height:1.35}
+nav ul{position:sticky;top:24px;list-style:none;margin:0;padding:0}
+nav a{display:block;padding:7px 0 7px 14px;color:var(--soft);text-decoration:none;border-left:3px solid var(--line)}
+nav a:hover{color:var(--ink)}nav a.on{color:var(--ink);border-color:var(--a);font-weight:600}
+main{min-width:0}main>:first-child{margin-top:0}
+main>p,main>ul,main>ol,main>.note,li>p{max-width:72ch}
+main ol,main ul{padding-left:1.4em}main li{margin:8px 0}main ol>li::marker{font-weight:600;color:var(--a)}
+figure{margin:16px 0 28px}figure a{display:inline-block;max-width:100%}
+figure img{display:block;max-width:100%;height:auto;border:1px solid var(--line);border-radius:6px}
+figcaption{color:var(--soft);font-size:.88rem;margin-top:8px}
+.note{margin:20px 0;padding:14px 18px;border-radius:6px;background:#e8f1fd;border-left:4px solid #1f73b7}
+.note.important{background:#fff6e0;border-color:#d98a04}.note.tip{background:#e9f7ef;border-color:#2e9e5b}
+.note p{margin:0}
+.scroll{overflow-x:auto;margin:18px 0}
+table{border-collapse:collapse;width:100%;font-size:.94rem;line-height:1.5}
+th,td{text-align:left;vertical-align:top;padding:10px 16px 10px 0;border-bottom:1px solid var(--line)}
+th{font-weight:600;border-bottom:2px solid var(--ink)}
+code,pre{font-family:"IBM Plex Mono",ui-monospace,Menlo,monospace;font-size:.88em}
+:not(pre)>code{background:#eef1f4;padding:.12em .35em;border-radius:3px;overflow-wrap:anywhere}
+.code{position:relative;margin:16px 0}
+pre{margin:0;background:#f4f6f8;border:1px solid var(--line);border-radius:6px;padding:16px 18px;overflow-x:auto;line-height:1.55}
+.code button{position:absolute;top:8px;right:8px;font:500 .8rem "IBM Plex Sans",sans-serif;color:var(--ink);background:#fff;border:1px solid #b9c2cb;border-radius:4px;padding:5px 10px;cursor:pointer}
+.code pre:nth-child(2){padding-right:84px}
+.flow{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.flow li{display:grid;grid-template-columns:3.6em minmax(0,1fr);gap:4px 12px;background:#fff;border:1px solid var(--line);border-radius:6px;padding:12px 16px}
+.flow b{font:500 .85rem/1.6 "IBM Plex Mono",monospace;color:var(--a)}.flow code{background:none;padding:0}
+.flow span{grid-column:2;color:var(--soft);font-size:.92rem;line-height:1.4}
+.player{position:relative;aspect-ratio:16/9;background:#000;border-radius:6px;overflow:hidden}
+.player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.chapters{list-style:none!important;padding:0!important;max-width:72ch}
+.chapters li{margin:0!important;border-bottom:1px solid var(--line)}
+.chapters a{display:grid;grid-template-columns:3.4em 1fr;gap:4px 14px;padding:14px 0;text-decoration:none;color:var(--ink)}
+.chapters a:hover strong{text-decoration:underline}.chapters time,.said time{color:var(--a);font-weight:600;font-variant-numeric:tabular-nums}
+.chapters span{grid-column:2;color:var(--soft);font-size:.95rem}
+details{border:1px solid var(--line);border-radius:6px;padding:14px 18px;max-width:calc(72ch + 36px)}summary{cursor:pointer;font-weight:600}
+.said p{display:grid;grid-template-columns:3.4em 1fr;gap:14px;margin:14px 0}
+footer{border-top:1px solid var(--line);color:var(--soft);font-size:.92rem}footer .wrap{padding-top:28px;padding-bottom:40px}footer p{margin:0 0 6px;max-width:80ch}
+@media(max-width:900px){.top.split .wrap{grid-template-columns:minmax(0,1fr)}.page{grid-template-columns:minmax(0,1fr);gap:28px}nav ul{position:static;columns:2;column-gap:24px}nav li{break-inside:avoid}}
+@media(max-width:560px){:root{font-size:16px}.wrap{padding-left:18px;padding-right:18px}.top .wrap{padding-top:36px;padding-bottom:32px;gap:28px}h2{margin-top:48px}nav ul{columns:1}th,td{padding-right:12px;min-width:8.5em}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{nav,.code button,.player{display:none}.page{display:block}}
+</style></head><body>
+<header class="top split"><div class="wrap"><div><h1>Ask Copilot about a Power BI report</h1><p class="lede">Ask a question in plain language and get a short answer with a chart. This video (2:33) shows how to open Copilot from Proxima Cloud CRM, what to ask, and what to check.</p><p class="by">Video and guide by Oleh Shynkarenko, technical writer</p></div><div class="player"><iframe src="https://www.youtube-nocookie.com/embed/oTcwrn9V-R8?enablejsapi=1&rel=0" title="Ask Copilot: Explainer" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div></div></header>
+<div class="wrap page"><nav aria-label="On this page"><ul><li><a href="#chapters">Chapters</a></li><li><a href="#steps">Follow along</a></li><li><a href="#questions">Questions to try</a></li><li><a href="#know">Good to know</a></li><li><a href="#transcript">Transcript</a></li><li><a href="#more">Related articles</a></li></ul></nav><main>
+<h2 id="chapters">Chapters</h2>
+<p>Select a chapter to play the video from that moment.</p>
+<ul class="chapters">
+<li><a data-t="0" href="https://youtu.be/oTcwrn9V-R8?t=0"><time>0:00</time><strong>Why ask instead of read</strong><span>Copilot summarizes a page, explains a metric, or shows a trend, with a chart to support the answer.</span></a></li>
+<li><a data-t="22" href="https://youtu.be/oTcwrn9V-R8?t=22"><time>0:22</time><strong>Open Copilot</strong><span>Dashboard, Power BI Reports, Ask Copilot, then Copilot on the toolbar.</span></a></li>
+<li><a data-t="35" href="https://youtu.be/oTcwrn9V-R8?t=35"><time>0:35</time><strong>Ask your first question</strong><span>Use a recommended question or type your own.</span></a></li>
+<li><a data-t="49" href="https://youtu.be/oTcwrn9V-R8?t=49"><time>0:49</time><strong>Ask about filtered data</strong><span>Copilot takes your filters into account and offers options if a question is too general.</span></a></li>
+<li><a data-t="73" href="https://youtu.be/oTcwrn9V-R8?t=73"><time>1:13</time><strong>Switch on Fabric IQ</strong><span>Faster and broader answers that use more Power BI resources.</span></a></li>
+<li><a data-t="82" href="https://youtu.be/oTcwrn9V-R8?t=82"><time>1:22</time><strong>Understand a metric</strong><span>What the chart measures and how each value is calculated.</span></a></li>
+<li><a data-t="93" href="https://youtu.be/oTcwrn9V-R8?t=93"><time>1:33</time><strong>Find weak spots</strong><span>The lowest-scoring criterion, who it applies to, and why.</span></a></li>
+<li><a data-t="103" href="https://youtu.be/oTcwrn9V-R8?t=103"><time>1:43</time><strong>See trends and patterns</strong><span>New charts and tables for the whole team.</span></a></li>
+<li><a data-t="124" href="https://youtu.be/oTcwrn9V-R8?t=124"><time>2:04</time><strong>Compare two groups</strong><span>GPs and surgeons side by side on calls, coverage, and frequency.</span></a></li>
+<li><a data-t="134" href="https://youtu.be/oTcwrn9V-R8?t=134"><time>2:14</time><strong>Check the answer</strong><span>Copilot can make mistakes, so review before you share.</span></a></li>
+</ul>
+<h2 id="steps">Follow along</h2>
+<ol>
+<li>On the <strong>Dashboard</strong>, open <strong>Power BI Reports</strong>.</li>
+<li>Select a report in the list on the left, then click <strong>Ask Copilot</strong> in the upper-right corner. The report opens in the Power BI service.</li>
+<li>Click <strong>Copilot</strong> on the toolbar. The <strong>Copilot</strong> panel opens on the right.</li>
+<li>Set the report filters if you want an answer about a particular pharmacy chain, region, or representative.</li>
+<li>Pick a recommended question or type your own.</li>
+</ol>
+<div class="note important"><p><strong>Important:</strong> Sign in to Power BI with the same email address that you use in Proxima CRM. If the accounts are different, the report won’t open.</p></div>
+<h2 id="questions">Questions to try</h2>
+<div class="scroll"><table><thead><tr><th>You want to</th><th>Ask</th></tr></thead><tbody>
+<tr><td>Understand a new report</td><td>What is this report page about?</td></tr>
+<tr><td>Check what a metric means</td><td>What does “Calls by target” mean and how is it calculated?</td></tr>
+<tr><td>Find a weak spot</td><td>Which criterion has the lowest score and why?</td></tr>
+<tr><td>See a trend</td><td>How has the overall score changed over the last months?</td></tr>
+<tr><td>Get a view the report doesn’t have</td><td>Show the CRM activity metrics (calls, coverage, promotions) by representative and month as a table.</td></tr>
+<tr><td>Compare two groups</td><td>Compare plan completion for GPs/Physicians and Surgeons.</td></tr>
+<tr><td>Share the result</td><td>Prep a summary for my team</td></tr>
+</tbody></table></div>
+<h2 id="know">Good to know</h2>
+<ul>
+<li>Your administrator enables Copilot.</li>
+<li>The <strong>Fabric IQ</strong> toggle is off by default. Switch it on for faster and broader answers, but it uses more of your organization’s Power BI resources.</li>
+<li>Copilot builds charts and tables in its own panel. The report doesn’t change.</li>
+<li>If the current month isn’t over, its figures are incomplete, so a drop at the end of a chart may not be real.</li>
+<li>Copilot uses AI, and its answers can contain mistakes. Review the answer and the chart before you act on them or share them.</li>
+</ul>
+<h2 id="transcript">Transcript</h2>
+<details class="said"><summary>Read the full narration</summary>
+<p><time>0:05</time><span>Reading a full report takes time. With Ask Copilot, you can simply ask a question about it in your own words. Copilot summarizes what a report page shows, explains a metric, or describes how an indicator has changed, and backs the answer up with a chart.</span></p>
+<p><time>0:19</time><span>Copilot is enabled by your administrator. On the dashboard, open Power BI Reports. Select the report you need in the list on the left, then click Ask Copilot in the upper-right corner. The report opens in the Power BI service. Click Copilot on the toolbar, and the Copilot panel appears on the right.</span></p>
+<p><time>0:35</time><span>Now ask your question. Pick one of the recommended questions, for example, “What is this report page about?” Or type your own. Copilot replies with a short summary: what the page is for, the main indicator, and the metrics behind it.</span></p>
+<p><time>0:49</time><span>Copilot also takes your filters into account. Let’s select the chain Drogaria Campo Grande. Ask your question in the panel. If it is too general, Copilot offers options to choose from: the overall score, the scores by criteria, or the trend over time. Choose one, and you get a clear conclusion with a chart to support it. Here, the score peaked in March and has been declining since.</span></p>
+<p><time>1:13</time><span>Switch the Fabric IQ toggle on to get faster and broader answers, but keep in mind that it uses more of your organization’s Power BI resources.</span></p>
+<p><time>1:22</time><span>Copilot explains what the chart measures and how each value is calculated: actual calls, planned calls, and the percentage of the plan achieved, with real numbers from your report.</span></p>
+<p><time>1:33</time><span>Ask Copilot to find weak spots. It names the lowest-scoring criterion, shows who it applies to, and explains why the score is low: repeated minimal ratings, not a one-off evaluation.</span></p>
+<p><time>1:43</time><span>Want to see the bigger picture? Copilot builds a new chart on the spot. It shows how calls, coverage, and promotion activity changed over time, and points out the key trends.</span></p>
+<p><time>1:54</time><span>Copilot also finds patterns across your team. It shows which representatives consistently reach more doctors and which have lower coverage, with a detailed table to back up its conclusions.</span></p>
+<p><time>2:04</time><span>And when you need a quick comparison, just name what to compare. Copilot sets GPs and surgeons side by side on calls, coverage, and frequency, and gives you a clear conclusion in seconds.</span></p>
+<p><time>2:14</time><span>One last thing: Copilot uses artificial intelligence, and its answers can contain mistakes. Always review the answer and the chart before you act on them or share them with your team.</span></p>
+</details>
+<h2 id="more">Related articles</h2>
+<ul><li><a href="https://learn.proximaresearch.com/hc/en-us/articles/30415393096348">Ask Copilot into Power BI report</a>: the same steps with screenshots</li><li><a href="https://learn.proximaresearch.com/hc/en-us/articles/30467349862684">Ask Copilot: Usage Examples</a>: more questions with real answers</li></ul>
+</main></div>
+<footer><div class="wrap"><p>The video was first published in the Proxima Research knowledge base in September 2026: <a href="https://learn.proximaresearch.com/hc/en-us/articles/30478086835356">Ask Copilot. Video explainer</a>.</p><p>More of my work: <a href="https://tw-portfolio-en.netlify.app/">portfolio</a> and <a href="https://github.com/SingingFoot">GitHub</a>.</p></div></footer>
+<script>document.querySelectorAll('.code button').forEach(b=>b.onclick=async()=>{const t=b.nextElementSibling.innerText;try{await navigator.clipboard.writeText(t);b.textContent='Copied'}catch(e){getSelection().selectAllChildren(b.nextElementSibling);b.textContent='Selected'}setTimeout(()=>b.textContent='Copy',1600)});
+const L=[...document.querySelectorAll('nav a')],H=L.map(a=>document.querySelector(a.hash));
+const on=()=>{let k=0;H.forEach((h,i)=>{if(h.getBoundingClientRect().top<140)k=i});if(innerHeight+scrollY>=document.documentElement.scrollHeight-4)k=H.length-1;L.forEach((a,i)=>a.classList.toggle('on',i===k))};addEventListener('scroll',on,{passive:true});on();const f=document.querySelector('iframe'),say=(func,args)=>f.contentWindow.postMessage(JSON.stringify({event:'command',func,args}),'*');
+document.querySelectorAll('.chapters a').forEach(a=>a.onclick=e=>{e.preventDefault();say('seekTo',[+a.dataset.t,true]);say('playVideo',[]);f.scrollIntoView({block:'center'})});</script></body></html>
